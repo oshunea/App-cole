@@ -1,0 +1,46 @@
+nom,email,poste,competences,salaire_k,ville
+Camille Martin,camille.martin@mail.test,Architecte Cloud,"Azure, TypeScript, Python",130,Bordeaux
+Hugo Bernard,hugo.bernard@mail.test,VP Engineering,"Go, Python, AWS",125,Paris
+Inès Dubois,inès.dubois@mail.test,Lead DevOps,"TypeScript, Kubernetes, AWS",130,Bordeaux
+Théo Thomas,theo.thomas@mail.test,Lead DevOps,"Python, Kubernetes, AWS",220,Bordeaux
+Léa Robert,lea.robert@mail.test,CTO,"Cybersécurité, TypeScript, Python",155,Paris
+Nathan Richard,nathan.richard@mail.test,Data Scientist,"Machine Learning, TypeScript, Azure",205,Paris
+Sarah Petit,sarah.petit@mail.test,Engineering Manager,"Data Engineering, Azure, Kubernetes",210,Bordeaux
+Lucas Durand,lucas.durand@mail.test,Head of Data,"Go, Kubernetes, Data Engineering",210,Paris
+Emma Leroy,emma.leroy@mail.test,Head of Data,"Scala, Data Engineering, TypeScript",170,Lille
+Maxime Moreau,maxime.moreau@mail.test,Directeur Technique,"Go, Machine Learning, AWS",145,Lyon
+Julie Simon,julie.simon@mail.test,VP Engineering,"Cybersécurité, Machine Learning, Scala",170,Lille
+Antoine Laurent,antoine.laurent@mail.test,Engineering Manager,"Cybersécurité, Kubernetes, Data Engineering",200,Lille
+Clara Lefebvre,clara.lefebvre@mail.test,Data Scientist,"Go, Azure, Scala",185,Paris
+Romain Michel,romain.michel@mail.test,VP Engineering,"Data Engineering, Go, Cybersécurité",175,Bordeaux
+Manon Garcia,manon.garcia@mail.test,Directeur Technique,"Cybersécurité, Scala, Kubernetes",130,Nantes
+Paul David,paul.david@mail.test,Directeur Technique,"Kubernetes, Python, Machine Learning",220,Bordeaux
+Zoé Bertrand,zoe.bertrand@mail.test,Directeur Technique,"Machine Learning, TypeScript, Go",120,Lille
+Adrien Roux,adrien.roux@mail.test,Architecte Cloud,"Azure, Kubernetes, Scala",125,Lyon
+Alice Vincent,alice.vincent@mail.test,Engineering Manager,"Azure, AWS, TypeScript",180,Lille
+Victor Fournier,victor.fournier@mail.test,VP Engineering,"Azure, Scala, TypeScript",205,Nantes
+Eva Morel,eva.morel@mail.test,Data Scientist,"TypeScript, Data Engineering, Machine Learning",185,Nantes
+Louis Girard,louis.girard@mail.test,Lead DevOps,"AWS, Azure, Kubernetes",145,Lyon
+Jade Andre,jade.andre@mail.test,Head of Data,"AWS, Python, Scala",210,Lyon
+Samuel Mercier,samuel.mercier@mail.test,Engineering Manager,"Machine Learning, Python, Azure",185,Bordeaux
+Lola Dupont,lola.dupont@mail.test,Architecte Cloud,"Cybersécurité, Go, Azure",200,Bordeaux
+Mehdi Lambert,mehdi.lambert@mail.test,CTO,"Scala, Data Engineering, TypeScript",180,Lille
+Anaïs Bonnet,anais.bonnet@mail.test,Lead DevOps,"Kubernetes, Scala, TypeScript",125,Lyon
+Karim Francois,karim.francois@mail.test,VP Engineering,"AWS, Scala, Azure",135,Nantes
+Noémie Martinez,noemie.martinez@mail.test,CTO,"Kubernetes, Python, Azure",205,Paris
+Bastien Legrand,bastien.legrand@mail.test,Architecte Cloud,"Cybersécurité, Python, Kubernetes",150,Bordeaux
+Chloé Garnier,chloe.garnier@mail.test,Lead DevOps,"Azure, Machine Learning, Go",215,Nantes
+Yanis Faure,yanis.faure@mail.test,Directeur Technique,"Kubernetes, Cybersécurité, Scala",190,Lille
+Marion Rousseau,marion.rousseau@mail.test,Directeur Technique,"Machine Learning, Kubernetes, Azure",135,Nantes
+Olivier Blanc,olivier.blanc@mail.test,Engineering Manager,"Scala, Azure, Python",150,Bordeaux
+Pauline Guerin,pauline.guerin@mail.test,Architecte Cloud,"Azure, Data Engineering, Python",200,Nantes
+Thomas Muller,thomas.muller@mail.test,VP Engineering,"Machine Learning, Data Engineering, Go",145,Nantes
+Camill Martin,perso.camille.martin@mail.test,Architecte Cloud,"Azure, TypeScript, Python",130,Bordeaux
+Nathan  RICHARD,perso.nathan.richard@mail.test,Data Scientist,"Machine Learning, TypeScript, Azure",205,Paris
+Maxime Moreau ,perso.maxime.moreau@mail.test,Directeur Technique,"Go, Machine Learning, AWS",145,Lyon
+Menon Garcia,perso.manon.garcia@mail.test,Directeur Technique,"Cybersécurité, Scala, Kubernetes",130,Nantes
+Eva More,perso.eva.morel@mail.test,Data Scientist,"TypeScript, Data Engineering, Machine Learning",185,Nantes
+KARIM Francois,perso.karim.francois@mail.test,VP Engineering,"AWS, Scala, Azure",135,Nantes
+Hugo Moreau,hugo.moreau2@mail.test,Head of Data,"Data Engineering, Cybersécurité, Go",220,Paris
+Lucas Richard,l.richard@mail.test,Head of Data,"Cybersécurité, AWS, Data Engineering",180,Paris
+Sarah Thomas,sarah.thomas.dev@mail.test,Head of Data,"AWS, Data Engineering, Scala",175,Paris
