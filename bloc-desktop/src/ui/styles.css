@@ -1,0 +1,23 @@
+:root[data-theme='dark'] { --bg:#12161a; --card:#1b2127; --ink:#e8eeee; --mut:#8fa1a1; --acc:#2dd4bf; --on-acc:#042f2a; --line:#2b343b; --ok:#4ade80; --warn:#fbbf24; --bad:#f87171; }
+:root[data-theme='light'] { --bg:#f6f5f1; --card:#ffffff; --ink:#1d2a2a; --mut:#667070; --acc:#0f766e; --on-acc:#ffffff; --line:#e4e2da; --ok:#15803d; --warn:#b45309; --bad:#b91c1c; }
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.45 'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+.shell { max-width: 960px; margin: auto; padding: 16px; }
+header { display:flex; align-items:center; gap:16px; margin-bottom:14px; }
+header h1 { font-size:20px; margin:0; flex:0 0 auto; }
+nav { flex:1; display:flex; gap:8px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:14px; }
+.kpi, .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+.kpi b { display:block; font-size:26px; } .kpi span, .muted, small { color:var(--mut); font-size:13px; }
+form { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+input, select { padding:9px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); font:inherit; min-width:0; }
+input { flex:1 1 160px; }
+button { padding:9px 14px; border:0; border-radius:8px; background:var(--acc); color:var(--on-acc); font:inherit; cursor:pointer; }
+button.sec { background:transparent; color:var(--acc); border:1px solid var(--acc); }
+.row { display:flex; align-items:center; gap:10px; padding:10px 0; border-top:1px solid var(--line); flex-wrap:wrap; }
+.row:first-child { border-top:0; } .who { flex:1 1 180px; } .who small { display:block; }
+.bar { display:flex; gap:3px; flex:1 1 150px; }
+.wk { flex:1; height:22px; border-radius:4px; background:var(--line); font-size:11px; display:grid; place-items:center; color:var(--mut); }
+.wk.on { background:var(--acc); color:var(--on-acc); }
+.tag { font-size:12px; padding:2px 8px; border-radius:99px; border:1px solid currentColor; white-space:nowrap; }
+.tag.regular { color:var(--ok); } .tag.new, .tag.to-follow-up { color:var(--warn); } .tag.at-risk { color:var(--bad); }

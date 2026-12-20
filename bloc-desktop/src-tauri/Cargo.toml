@@ -1,0 +1,17 @@
+[package]
+name = "bloc-desktop"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+# SQLite chiffré (SQLCipher, AES-256), compilé avec OpenSSL embarqué : rien à installer sur Windows.
+rusqlite = { version = "0.32", features = ["bundled-sqlcipher-vendored-openssl"] }
+# Coffre d'identifiants Windows (Credential Manager) pour la clé de chiffrement.
+keyring = { version = "3", features = ["windows-native"] }
+rand = "0.8"
+hex = "0.4"
