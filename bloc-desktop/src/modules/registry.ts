@@ -1,5 +1,6 @@
 import type { ComponentType } from 'react';
 import type { Repository } from '../data/repository';
+import { AssistantModule } from './AssistantModule';
 import { MembersModule } from './MembersModule';
 
 /**
@@ -14,4 +15,5 @@ export interface AppModule {
 
 export const modules: AppModule[] = [
   { id: 'members', title: 'Abonnés', Component: MembersModule },
+  { id: 'assistant', title: 'Claude', Component: AssistantModule },
 ];

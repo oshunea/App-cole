@@ -21,3 +21,6 @@ button.sec { background:transparent; color:var(--acc); border:1px solid var(--ac
 .wk.on { background:var(--acc); color:var(--on-acc); }
 .tag { font-size:12px; padding:2px 8px; border-radius:99px; border:1px solid currentColor; white-space:nowrap; }
 .tag.regular { color:var(--ok); } .tag.new, .tag.to-follow-up { color:var(--warn); } .tag.at-risk { color:var(--bad); }
+.chat { min-height: 160px; max-height: 50vh; overflow: auto; margin-bottom: 10px; }
+.msg { margin: 6px 0; } .msg.moi b { color: var(--acc); } .msg.claude b { color: var(--warn); }
+.approval { border: 1px solid var(--warn); border-radius: 8px; padding: 10px; margin-bottom: 10px; }

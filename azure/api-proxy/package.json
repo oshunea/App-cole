@@ -1,0 +1,9 @@
+{
+  "name": "bloc-api-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/src/functions/chat.js",
+  "scripts": { "build": "tsc", "start": "func start" },
+  "dependencies": { "@azure/functions": "^4.0.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "~5.8.3" }
+}
